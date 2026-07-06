@@ -1,0 +1,4 @@
+interface:
+  display_name: "QA Wiki"
+  short_description: "Store Codex Q&A and build searchable wiki pages"
+  default_prompt: "Use $qa-wiki to save this conversation, organize it into a wiki, and refresh the viewer."
